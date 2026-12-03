@@ -1,0 +1,37 @@
+{
+  "effectiveDate": "2026-10-01",
+  "market": "Hong Kong (+852)",
+  "currencyBaseline": "USD",
+  "usdToHkd": 7.8,
+  "meta": {
+    "freeServiceQuotaMonthly": 1000,
+    "serviceRateUsd": 0.026,
+    "utilityRateUsd": 0.026,
+    "marketingRateUsd": 0.0732
+  },
+  "platforms": {
+    "agenticosBasic": {
+      "name": "AgenticOS Basic (Built-in Official FavCRM WABA)",
+      "monthlySoftwareUsd": 19.99,
+      "annualMonthlyEquivalentUsd": 19.99,
+      "metaMarkupPct": 0
+    },
+    "sleekflow": {
+      "name": "SleekFlow",
+      "essential": { "maxSeats": 3, "monthlyUsd": 69, "annualMonthlyEquivalentUsd": 49 },
+      "pro": { "maxSeats": 10, "monthlyUsd": 139, "annualMonthlyEquivalentUsd": 109 },
+      "extraSeatMonthlyUsd": 25
+    },
+    "wati": {
+      "name": "Wati",
+      "growth": { "maxSeats": 3, "monthlyUsd": 69, "annualMonthlyEquivalentUsd": 49 },
+      "pro": { "maxSeats": 5, "monthlyUsd": 149, "annualMonthlyEquivalentUsd": 99 },
+      "extraSeatMonthlyUsd": 24,
+      "hasWalletSpreadNote": true
+    }
+  },
+  "interactiveCalculator": {
+    "zhHK": "https://agenticos.hk/tools/whatsapp-api-cost-calculator/",
+    "en": "https://agenticos.hk/en/tools/whatsapp-api-cost-calculator/"
+  }
+}

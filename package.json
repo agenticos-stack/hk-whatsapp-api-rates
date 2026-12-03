@@ -1,0 +1,16 @@
+{
+  "name": "@agenticos-stack/hk-whatsapp-api-rates",
+  "version": "1.0.0",
+  "description": "Open October 2026 Meta Hong Kong (+852) WhatsApp Business API (WABA) rate dataset & zero-dependency cost calculator",
+  "type": "module",
+  "main": "./calculator.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agenticos-stack/hk-whatsapp-api-rates.git"
+  },
+  "homepage": "https://agenticos.hk/tools/whatsapp-api-cost-calculator/",
+  "license": "MIT"
+}
