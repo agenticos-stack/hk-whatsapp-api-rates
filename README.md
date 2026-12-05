@@ -47,11 +47,12 @@ node --test
 
 ---
 
-## Hong Kong SME Evaluation Resources
+## Related Free Tools & Official WABA Integration
 
-- **Interactive Calculator:** [agenticos.hk/tools/whatsapp-api-cost-calculator](https://agenticos.hk/tools/whatsapp-api-cost-calculator/)
-- **2026 HK Platform Breakdown:** [SleekFlow vs. Wati vs. AgenticOS Comparison](https://agenticos.hk/compare/sleekflow-vs-wati-vs-agenticos-hk/)
-- **Official WABA Integration:** [AgenticOS Official WhatsApp Business API App](https://agenticos.hk/apps/waba/) (0% markup over Meta rates, company-owned number, human `@guard` approval)
+- **Official WABA Integration:** [AgenticOS Official WhatsApp Business API App (zh-HK)](https://agenticos.hk/apps/waba/) · [English](https://agenticos.hk/en/apps/waba/) (0% markup over Meta rates, company-owned number, human `@guard` approval)
+- **HK Team AI Seat Cost Calculator (Compare Per-Seat AI Subscriptions vs No-Seat-Tax):** [zh-HK](https://agenticos.hk/tools/ai-seat-cost-calculator/) · [English](https://agenticos.hk/en/tools/ai-seat-cost-calculator/)
+- **Interactive WABA Calculator:** [zh-HK](https://agenticos.hk/tools/whatsapp-api-cost-calculator/) · [English](https://agenticos.hk/en/tools/whatsapp-api-cost-calculator/)
+- **2026 HK Platform Breakdown:** [SleekFlow vs. Wati vs. AgenticOS Comparison](https://agenticos.hk/compare/sleekflow-vs-wati-vs-agenticos-hk/) · [AgenticOS Platform Overview](https://agenticos.hk/platform/)
 
 ## License
 
